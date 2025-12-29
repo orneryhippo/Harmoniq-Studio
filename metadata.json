@@ -1,0 +1,8 @@
+{
+  "name": "Harmoniq Music Theory Studio",
+  "description": "A comprehensive music theory platform for visualizing scales, chords, and generating artistic musical concepts using Gemini 3 Pro models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
